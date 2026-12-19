@@ -1,8 +1,8 @@
 {
-  "version": "2.9.4",
-  "url": "https://raw.githubusercontent.com/SIGMA-SERVICE/volt-updates/main/setups/Volt-Setup-2.9.4.exe",
-  "sha256": "90a8563e61571b9d60a079f57bb04776e1592ddc6eb87e5f7b7882dfc4b153f2",
-  "size": 1725185,
-  "notes": "NEU in 2.9.4\n- Update-Knopf oben: Sobald eine neue Version da ist, erscheint oben neben „Bereit/Läuft“ ein oranger Knopf „Update X“. Ein Klick – fertig.\n- Beim Update bleibt kein altes Fenster mehr offen: Volt schließt sich, das Setup wartet darauf und startet danach nur die neue Version.\n- Volt läuft immer nur einmal: Ein zweiter Start holt das offene Fenster nach vorne.\n- Die Update-Quelle ist fest eingestellt und wird nicht mehr angezeigt.",
+  "version": "2.9.5",
+  "url": "https://raw.githubusercontent.com/SIGMA-SERVICE/volt-updates/main/setups/Volt-Setup-2.9.5.exe",
+  "sha256": "27a97db3e4f09aaebd6230d7442ca60d24aef9737c2c4883202424eb5a118f8a",
+  "size": 1725919,
+  "notes": "NEU in 2.9.5\n- Craft-Event: Ist ein Material (Holz, Stein, Lehm …) voll, nimmt Volt sofort Gold, Elixier oder Dunkles Elixier – je nachdem, was am meisten Platz hat. Er tippt nicht mehr immer wieder auf das volle Material. Erkennt er ein volles Material erst daran, dass das Spiel den Tipp ignoriert, merkt er sich das bis zum nächsten Craften.",
   "page": "https://github.com/SIGMA-SERVICE/volt-updates"
 }
