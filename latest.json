@@ -1,0 +1,8 @@
+{
+  "version": "2.9.2",
+  "url": "https://raw.githubusercontent.com/SIGMA-SERVICE/volt-updates/main/setups/Volt-Setup-2.9.2.exe",
+  "sha256": "d42aec36fbceb6012487e4f8f64dba7b99e6de309e8e6db3e9d749f11881cddd",
+  "size": 1721992,
+  "notes": "NEU in 2.9.2\n- Mauern: Volt bricht nicht mehr still ab, wenn er eine Mauer-Zeile nicht lesen kann – er überspringt sie und entscheidet mit den übrigen. Jeder Grund, warum keine Mauer gebaut wurde, steht jetzt auf der Seite „Upgrades“.\n- Neu: „Welche Mauern“ – „Niedrigste zuerst“ (gleichmäßige Mauer) oder „Zufällig“ (schneller).\n- Start-Fix: Volt nimmt jetzt ein schon installiertes Python (3.12, 3.13 oder 3.14) statt eins herunterzuladen. Das behebt „Einrichtung fehlgeschlagen … Internetverbindung“, obwohl Internet da war. Falls doch etwas schiefgeht, steht die Ursache in einrichtung-log.txt.\n- Updates kommen zusätzlich direkt aus dem Repo, damit sie ohne Handarbeit erscheinen.",
+  "page": "https://github.com/SIGMA-SERVICE/volt-updates"
+}
