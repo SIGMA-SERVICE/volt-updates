@@ -1,8 +1,8 @@
 {
-  "version": "2.9.3",
-  "url": "https://raw.githubusercontent.com/SIGMA-SERVICE/volt-updates/main/setups/Volt-Setup-2.9.3.exe",
-  "sha256": "1817382c6be7dc6a5dd1a7b0deac666f50bcfd06b5ec7f2e8bc6531d3f28738c",
-  "size": 1723545,
-  "notes": "NEU in 2.9.3\n- „Connection lost – Another device is connecting“: Volt wartet die eingestellte Zeit (Standard 5 Minuten), drückt selbst auf „Reload“ und macht weiter, als wäre nichts gewesen. Spielst du dann noch am Handy, wartet er einfach noch eine Runde. Einstellbar unter „Lauf“ → „Zeit sparen“.",
+  "version": "2.9.4",
+  "url": "https://raw.githubusercontent.com/SIGMA-SERVICE/volt-updates/main/setups/Volt-Setup-2.9.4.exe",
+  "sha256": "90a8563e61571b9d60a079f57bb04776e1592ddc6eb87e5f7b7882dfc4b153f2",
+  "size": 1725185,
+  "notes": "NEU in 2.9.4\n- Update-Knopf oben: Sobald eine neue Version da ist, erscheint oben neben „Bereit/Läuft“ ein oranger Knopf „Update X“. Ein Klick – fertig.\n- Beim Update bleibt kein altes Fenster mehr offen: Volt schließt sich, das Setup wartet darauf und startet danach nur die neue Version.\n- Volt läuft immer nur einmal: Ein zweiter Start holt das offene Fenster nach vorne.\n- Die Update-Quelle ist fest eingestellt und wird nicht mehr angezeigt.",
   "page": "https://github.com/SIGMA-SERVICE/volt-updates"
 }
