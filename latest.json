@@ -1,8 +1,8 @@
 {
-  "version": "2.9.5",
-  "url": "https://raw.githubusercontent.com/SIGMA-SERVICE/volt-updates/main/setups/Volt-Setup-2.9.5.exe",
-  "sha256": "27a97db3e4f09aaebd6230d7442ca60d24aef9737c2c4883202424eb5a118f8a",
-  "size": 1725919,
-  "notes": "NEU in 2.9.5\n- Craft-Event: Ist ein Material (Holz, Stein, Lehm …) voll, nimmt Volt sofort Gold, Elixier oder Dunkles Elixier – je nachdem, was am meisten Platz hat. Er tippt nicht mehr immer wieder auf das volle Material. Erkennt er ein volles Material erst daran, dass das Spiel den Tipp ignoriert, merkt er sich das bis zum nächsten Craften.",
+  "version": "3.0.0",
+  "url": "https://raw.githubusercontent.com/SIGMA-SERVICE/volt-updates/main/setups/Volt-Setup-3.0.0.exe",
+  "sha256": "6f94749f7e3e2341702afed561e0fe55962bb0aa1bee413c8d4d7cc9683c1f96",
+  "size": 1731069,
+  "notes": "NEU in 3.0\n- Neues Design: ruhiger, klarer, professioneller. Jede Einstellung steht als eigene Zeile da – links, was sie macht, rechts der Schalter. Gleiches Muster auf allen Seiten.\n- Upgrades-Seite neu geordnet: zwei klare Blöcke „Gebäude“ und „Mauern“, darunter deine Reihenfolge. Nichts ragt mehr aus dem Fenster.\n- Bestätigen-Fenster („Upgrade Wall to Level 13?“ / Gebäude): Volt liest Titel, Preis und Währung direkt aus dem Fenster und drückt „Confirm“ – auch mit Gold-Pass-Kasten oder anderem Layout. Edelsteine nie.\n- Preise: Der Preis im Bestätigen-Fenster ist die Wahrheit. Hat Volt im Bau-Menü falsch gelesen, korrigiert er seine Preisliste selbst. Mauer-Preise werden robuster gelesen.\n- Kampfbelohnungen: Gold/Elixier/Dunkles Elixier werden zusätzlich an der Farbe des Symbols geprüft – kein Dunkles Elixier mehr, das als Elixier durchrutscht.\n- Craft-Event: Volt prüft zuverlässig im eingestellten Abstand. Findet er das Craft-Gebäude einmal nicht, versucht er es nach 1 Minute erneut statt erst nach dem ganzen Intervall. „Jetzt prüfen“ greift beim nächsten Moment im Dorf, auch direkt nach dem Start.\n- Events- und Einstellungen-Seite aufgeräumt, doppelte Einstellungen entfernt.",
   "page": "https://github.com/SIGMA-SERVICE/volt-updates"
 }
