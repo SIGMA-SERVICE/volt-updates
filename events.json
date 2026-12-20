@@ -1,0 +1,35 @@
+{
+  "updated": "2026-12-20",
+  "events": [
+    {
+      "id": "craft-2026-12",
+      "name": "Craft Event",
+      "name_en": "Craft Event",
+      "kind": "craft",
+      "start": 1796889600.0,
+      "end": 1797926400.0,
+      "hint": "Volt sammelt Material im Kampf und craftet automatisch.",
+      "hint_en": "Volt collects materials in battle and crafts automatically."
+    },
+    {
+      "id": "clangames-2026-12",
+      "name": "Clan-Spiele",
+      "name_en": "Clan Games",
+      "kind": "clan_games",
+      "start": 1797926400.0,
+      "end": 1798444800.0,
+      "hint": "Aufgaben wählst du im Spiel – Volts Angriffe zählen für Beute-Aufgaben mit.",
+      "hint_en": "You pick tasks in the game – Volt’s attacks count for loot tasks."
+    },
+    {
+      "id": "cookie-2026-12",
+      "name": "Mega-Keks",
+      "name_en": "Mega C.O.O.K.I.E",
+      "kind": "cookie",
+      "start": 1798444800.0,
+      "end": 1798531200.0,
+      "hint": "Belohnungen abholen lassen (Events → Abholen).",
+      "hint_en": "Let Volt claim rewards (Events → Claim)."
+    }
+  ]
+}
