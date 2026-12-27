@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-27",
   "events": [
     {
       "id": "craft-2026-12",
@@ -30,6 +30,26 @@
       "end": 1798531200.0,
       "hint": "Belohnungen abholen lassen (Events → Abholen).",
       "hint_en": "Let Volt claim rewards (Events → Claim)."
+    },
+    {
+      "id": "cwl-2027-01",
+      "name": "Clankriegsliga",
+      "name_en": "Clan War Leagues",
+      "kind": "cwl",
+      "start": 1798790400.0,
+      "end": 1799654400.0,
+      "hint": "Kriegsangriffe machst du selbst – Volt farmt nebenbei weiter.",
+      "hint_en": "You do the war attacks yourself – Volt keeps farming on the side."
+    },
+    {
+      "id": "clangames-2027-01",
+      "name": "Clan-Spiele",
+      "name_en": "Clan Games",
+      "kind": "clan_games",
+      "start": 1800604800.0,
+      "end": 1801123200.0,
+      "hint": "Aufgaben wählst du im Spiel – Volts Angriffe zählen für Beute-Aufgaben mit.",
+      "hint_en": "You pick tasks in the game – Volt’s attacks count for loot tasks."
     }
   ]
 }
